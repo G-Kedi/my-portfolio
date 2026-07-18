@@ -7,12 +7,15 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <!-- Skip to content (accessibilité) -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
     <!-- En-tête -->
     <header>
-      <nav>
+      <nav aria-label="Navigation principale">
         <div class="nav-container">
           <div class="logo">
-            <img src="images/logo.png" alt="">
+            <img src="images/logo.png" alt="Logo de Gédéon KEDI" />
           </div>
 
           <!-- Checkbox pour activer le menu -->
@@ -28,16 +31,25 @@
           <!-- Liens du menu -->
           <ul>
             <li><a href="#home">Accueil</a></li>
-            <li><a href="#education">Formation</a></li>
-            <li><a href="#skills">Mes compétences</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#experience">Parcours</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
+
+          <!-- Toggle dark mode -->
+          <input type="checkbox" id="dark-mode-toggle" />
+          <label for="dark-mode-toggle" class="dark-mode-btn" aria-label="Basculer le mode sombre">
+            <span class="icon-sun">&#9788;</span>
+            <span class="icon-moon">&#9790;</span>
+          </label>
         </div>
       </nav>
     </header>
 
     <!-- Contenu principal -->
-    <main>
+    <main id="main-content">
       <section id="home" class="hero-section">
         <div class="hero-text">
           <h1>Gédéon KEDI</h1>
@@ -48,122 +60,334 @@
             travailler sur des projets qui me permettent d'améliorer mes
             compétences techniques.
           </p>
-          <a href="" class="hero-cta">Contactez-moi</a>
+          <a href="#contact" class="hero-cta">Contactez-moi</a>
+        </div>
+      </section>
+
+      <!-- Section About -->
+      <section id="about" class="about-section animate-on-scroll">
+        <div class="about-container">
+          <div class="about-image">
+            <img src="images/gedeonkedi.jpg" alt="Photo de Gédéon KEDI" />
+          </div>
+          <div class="about-text">
+            <h2>Qui suis-je ?</h2>
+            <p>
+              Je m'appelle <strong>Gédéon KEDI</strong>, je suis un développeur web
+              passionné basé en RDC. Mon parcours dans l'informatique a commencé
+              par une curiosité pour la manière dont les sites web sont construits,
+              et s'est transformé en une véritable vocation.
+            </p>
+            <p>
+              Aujourd'hui, je me spécialise dans le développement front-end avec
+              HTML, CSS et JavaScript, tout en explorant les technologies back-end
+              comme Python et PHP. Je suis actuellement étudiant à
+              <strong>Akieni Academy</strong>, où j'affine mes compétences et
+              travaille sur des projets concrets.
+            </p>
+            <p>
+              Mon objectif est de créer des interfaces web modernes, accessibles et
+              performantes. Je crois fermement que le bon code est à la fois
+              propre, lisible et utile aux utilisateurs.
+            </p>
+            <a href="#contact" class="about-cta">Me contacter</a>
+          </div>
         </div>
       </section>
 
       <!-- Section Compétences -->
-      <section id="skills" class="my-skills-section">
+      <section id="skills" class="my-skills-section animate-on-scroll">
         <h2>Mes compétences</h2>
 
-        <ul class="my-skills">
-          <li class="skill-card">
-            <h3>HTML</h3>
-            <img src="images/html.png" alt="icone HTML" />
-          </li>
-          <li class="skill-card">
-            <h3>CSS</h3>
-            <img src="images/css.png" alt="icone CSS" />
-          </li>
-          <li class="skill-card">
-            <h3>Javascript</h3>
-            <img src="images/javascript.png" alt="icone Javascript" />
-          </li>
-          <li class="skill-card">
-            <h3>Python</h3>
-            <img src="images/python.png" alt="icone Python" />
-          </li>
-          <li class="skill-card">
-            <h3>PHP</h3>
-            <img src="images/php.png" alt="icone php" />
-          </li>
-          <li class="skill-card">
-            <h3>Git et GitHub</h3>
-            <img src="images/css.png" alt="icone Git" />
-          </li>
-        </ul>
-      </section>
+        <div class="skills-container">
+          <div class="skill-item">
+            <div class="skill-header">
+              <img src="images/html.png" alt="icone HTML" class="skill-icon" />
+              <h3>HTML</h3>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--fill: 90%;"></div>
+            </div>
+          </div>
 
-      <!-- Section Formation -->
-      <section id="education" class="education">
-        <h2>Ma formation</h2>
-        <div class="education-cards">
-          <div class="education-card">
-            <h3>2026 - Aujourd'hui</h3>
-            <p>Étudiant en Développement web | Akieni Academy</p>
+          <div class="skill-item">
+            <div class="skill-header">
+              <img src="images/css.png" alt="icone CSS" class="skill-icon" />
+              <h3>CSS</h3>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--fill: 85%;"></div>
+            </div>
           </div>
-          <div class="education-card">
-            <h3>2022 - 2024</h3>
-            <p>Formation en Développement Web Fullstack | Openclassrooms</p>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <img src="images/javascript.png" alt="icone JavaScript" class="skill-icon" />
+              <h3>JavaScript</h3>
+              <span class="skill-percent">60%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--fill: 60%;"></div>
+            </div>
           </div>
-          <div class="education-card">
-            <h3>2020</h3>
-            <p>Formation d'initiation au développement web</p>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <img src="images/python.png" alt="icone Python" class="skill-icon" />
+              <h3>Python</h3>
+              <span class="skill-percent">55%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--fill: 55%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <img src="images/php.png" alt="icone PHP" class="skill-icon" />
+              <h3>PHP</h3>
+              <span class="skill-percent">50%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--fill: 50%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <img src="images/git.png" alt="icone Git" class="skill-icon" />
+              <h3>Git & GitHub</h3>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--fill: 70%;"></div>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- Section Réseaux sociaux -->
-      <section class="socials">
-        <a href="https://github.com/g-kedi" target="_blank">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            x="0px"
-            y="0px"
-            width="50"
-            height="50"
-            viewBox="0 0 50 50"
-          >
-            <path
-              d="M17.791,46.836C18.502,46.53,19,45.823,19,45v-5.4c0-0.197,0.016-0.402,0.041-0.61C19.027,38.994,19.014,38.997,19,39 c0,0-3,0-3.6,0c-1.5,0-2.8-0.6-3.4-1.8c-0.7-1.3-1-3.5-2.8-4.7C8.9,32.3,9.1,32,9.7,32c0.6,0.1,1.9,0.9,2.7,2c0.9,1.1,1.8,2,3.4,2 c2.487,0,3.82-0.125,4.622-0.555C21.356,34.056,22.649,33,24,33v-0.025c-5.668-0.182-9.289-2.066-10.975-4.975 c-3.665,0.042-6.856,0.405-8.677,0.707c-0.058-0.327-0.108-0.656-0.151-0.987c1.797-0.296,4.843-0.647,8.345-0.714 c-0.112-0.276-0.209-0.559-0.291-0.849c-3.511-0.178-6.541-0.039-8.187,0.097c-0.02-0.332-0.047-0.663-0.051-0.999 c1.649-0.135,4.597-0.27,8.018-0.111c-0.079-0.5-0.13-1.011-0.13-1.543c0-1.7,0.6-3.5,1.7-5c-0.5-1.7-1.2-5.3,0.2-6.6 c2.7,0,4.6,1.3,5.5,2.1C21,13.4,22.9,13,25,13s4,0.4,5.6,1.1c0.9-0.8,2.8-2.1,5.5-2.1c1.5,1.4,0.7,5,0.2,6.6c1.1,1.5,1.7,3.2,1.6,5 c0,0.484-0.045,0.951-0.11,1.409c3.499-0.172,6.527-0.034,8.204,0.102c-0.002,0.337-0.033,0.666-0.051,0.999 c-1.671-0.138-4.775-0.28-8.359-0.089c-0.089,0.336-0.197,0.663-0.325,0.98c3.546,0.046,6.665,0.389,8.548,0.689 c-0.043,0.332-0.093,0.661-0.151,0.987c-1.912-0.306-5.171-0.664-8.879-0.682C35.112,30.873,31.557,32.75,26,32.969V33 c2.6,0,5,3.9,5,6.6V45c0,0.823,0.498,1.53,1.209,1.836C41.37,43.804,48,35.164,48,25C48,12.318,37.683,2,25,2S2,12.318,2,25 C2,35.164,8.63,43.804,17.791,46.836z"
-            ></path>
-          </svg>
-        </a>
-        <a href="https://www.linkedin.com/in/gedeonkedi" target="_blank">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            x="0px"
-            y="0px"
-            width="48"
-            height="48"
-            viewBox="0 0 48 48"
-          >
-            <path
-              fill="#0288D1"
-              d="M42,37c0,2.762-2.238,5-5,5H11c-2.761,0-5-2.238-5-5V11c0-2.762,2.239-5,5-5h26c2.762,0,5,2.238,5,5V37z"
-            ></path>
-            <path
-              fill="#FFF"
-              d="M12 19H17V36H12zM14.485 17h-.028C12.965 17 12 15.888 12 14.499 12 13.08 12.995 12 14.514 12c1.521 0 2.458 1.08 2.486 2.499C17 15.887 16.035 17 14.485 17zM36 36h-5v-9.099c0-2.198-1.225-3.698-3.192-3.698-1.501 0-2.313 1.012-2.707 1.99C24.957 25.543 25 26.511 25 27v9h-5V19h5v2.616C25.721 20.5 26.85 19 29.738 19c3.578 0 6.261 2.25 6.261 7.274L36 36 36 36z"
-            ></path>
-          </svg>
-        </a>
-        <a href="https://web.facebook.com/kediged/" target="_blank">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            x="0px"
-            y="0px"
-            width="48"
-            height="48"
-            viewBox="0 0 48 48"
-          >
-            <path
-              fill="#3F51B5"
-              d="M42,37c0,2.762-2.238,5-5,5H11c-2.761,0-5-2.238-5-5V11c0-2.762,2.239-5,5-5h26c2.762,0,5,2.238,5,5V37z"
-            ></path>
-            <path
-              fill="#FFF"
-              d="M34.368,25H31v13h-5V25h-3v-4h3v-2.41c0.002-3.508,1.459-5.59,5.592-5.59H35v4h-2.287C31.104,17,31,17.6,31,18.723V21h4L34.368,25z"
-            ></path>
-          </svg>
-        </a>
+      <!-- Section Projets -->
+      <section id="projects" class="projects-section animate-on-scroll">
+        <h2>Mes projets</h2>
+
+        <!-- Filtres (CSS pur via checkbox) -->
+        <div class="filter-bar">
+          <input type="checkbox" id="filter-all" name="filter" class="filter-input" checked />
+          <label for="filter-all" class="filter-btn">Tous</label>
+
+          <input type="checkbox" id="filter-html" name="filter" class="filter-input" />
+          <label for="filter-html" class="filter-btn">HTML/CSS</label>
+
+          <input type="checkbox" id="filter-js" name="filter" class="filter-input" />
+          <label for="filter-js" class="filter-btn">JavaScript</label>
+
+          <input type="checkbox" id="filter-python" name="filter" class="filter-input" />
+          <label for="filter-python" class="filter-btn">Python</label>
+
+          <input type="checkbox" id="filter-php" name="filter" class="filter-input" />
+          <label for="filter-php" class="filter-btn">PHP</label>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Projet 1 -->
+          <article class="project-card" data-tech="html css">
+            <div class="project-thumb">
+              <img src="images/logo.png" alt="Aperçu du projet Portfolio" />
+              <div class="project-overlay">
+                <p class="project-long-desc">
+                  Portfolio personnel responsive avec dark mode, animations CSS
+                  et filtrage par technologie. Entièrement conçu en HTML et CSS
+                  sans aucune dépendance JavaScript.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/g-kedi" target="_blank" rel="noopener" aria="Voir le code source sur GitHub">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Portfolio Personnel</h3>
+              <p>Mon site portfolio responsive avec dark mode et animations.</p>
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="project-card" data-tech="html css">
+            <div class="project-thumb">
+              <img src="images/html.png" alt="Aperçu du projet Site Vitrine" />
+              <div class="project-overlay">
+                <p class="project-long-desc">
+                  Site vitrine pour un restaurant fictif avec menu dynamique,
+                  section galerie et formulaire de réservation. Design responsive
+                  et optimisé pour le SEO.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/g-kedi" target="_blank" rel="noopener" aria="Voir le code source sur GitHub">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Site Vitrine Restaurant</h3>
+              <p>Site vitrine responsive pour un restaurant avec galerie photos.</p>
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 3 -->
+          <article class="project-card" data-tech="html css js">
+            <div class="project-thumb">
+              <img src="images/javascript.png" alt="Aperçu du projet Todo App" />
+              <div class="project-overlay">
+                <p class="project-long-desc">
+                  Application de gestion de tâches avec ajout, modification,
+                  suppression et filtrage. Stockage local via localStorage pour
+                  persister les données entre les sessions.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/g-kedi" target="_blank" rel="noopener" aria="Voir le code source sur GitHub">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Todo App</h3>
+              <p>Application de gestion de tâches avec stockage local.</p>
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 4 -->
+          <article class="project-card" data-tech="html css php">
+            <div class="project-thumb">
+              <img src="images/php.png" alt="Aperçu du projet Blog" />
+              <div class="project-overlay">
+                <p class="project-long-desc">
+                  Blog personnel avec système d'articles, catégories et commentaires.
+                  Back-end développé en PHP avec base de données MySQL pour la
+                  gestion du contenu.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/g-kedi" target="_blank" rel="noopener" aria="Voir le code source sur GitHub">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Blog Personnel</h3>
+              <p>Blog avec articles, catégories et système de commentaires.</p>
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">PHP</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 5 -->
+          <article class="project-card" data-tech="python">
+            <div class="project-thumb">
+              <img src="images/python.png" alt="Aperçu du projet API Flask" />
+              <div class="project-overlay">
+                <p class="project-long-desc">
+                  API RESTful développée avec Flask pour gérer des utilisateurs
+                  et des ressources. Documentation Swagger intégrée et tests
+                  unitaires pour garantir la fiabilité.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/g-kedi" target="_blank" rel="noopener" aria="Voir le code source sur GitHub">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>API REST Flask</h3>
+              <p>API RESTful avec Flask, documentation Swagger et tests.</p>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 6 -->
+          <article class="project-card" data-tech="html css js">
+            <div class="project-thumb">
+              <img src="images/css.png" alt="Aperçu du projet Landing Page" />
+              <div class="project-overlay">
+                <p class="project-long-desc">
+                  Clone pixel-perfect d'une landing page SaaS moderne. Intégration
+                  responsive avec animations au scroll, grille CSS et design
+                  system cohérent.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/g-kedi" target="_blank" rel="noopener" aria="Voir le code source sur GitHub">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Clone Landing Page</h3>
+              <p>Clone responsive d'une landing page SaaS avec animations.</p>
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section Formation & Expérience -->
+      <section id="experience" class="experience-section animate-on-scroll">
+        <h2>Mon parcours</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2026 - Aujourd'hui</span>
+              <h3>Étudiant en Développement Web</h3>
+              <p class="timeline-place">Akieni Academy</p>
+              <p>Formation intensive en HTML, CSS, Git et méthodologies de développement web modernes.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2022 - 2024</span>
+              <h3>Formation Développement Web Fullstack</h3>
+              <p class="timeline-place">OpenClassrooms</p>
+              <p>Formation complète couvrant le front-end et le back-end avec HTML, CSS, JavaScript, Python et bases de données.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2020</span>
+              <h3>Initiation au Développement Web</h3>
+              <p class="timeline-place">En ligne</p>
+              <p>Premiers pas dans la programmation web : découverte de HTML, CSS et des bases de la logique algorithmique.</p>
+            </div>
+          </div>
+        </div>
       </section>
 
       <!-- Section Contact -->
-      <section id="contact" class="contact-section">
+      <section id="contact" class="contact-section animate-on-scroll">
         <h2>Contactez-moi</h2>
 
-        <form action="#" method="post" class="contact-form">
+        <form action="#" method="post" class="contact-form" aria-label="Formulaire de contact">
           <p>
             <label for="nom">Nom :</label><br />
             <input type="text" id="nom" name="nom" required />
@@ -193,8 +417,29 @@
     </main>
 
     <!-- Pied de page -->
-    <footer>
-      <p>&copy; 2026 Gédéon kEDI - Tous droits réservés.</p>
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-social">
+          <a href="https://github.com/g-kedi" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 50 50">
+              <path d="M17.791,46.836C18.502,46.53,19,45.823,19,45v-5.4c0-0.197,0.016-0.402,0.041-0.61C19.027,38.994,19.014,38.997,19,39 c0,0-3,0-3.6,0c-1.5,0-2.8-0.6-3.4-1.8c-0.7-1.3-1-3.5-2.8-4.7C8.9,32.3,9.1,32,9.7,32c0.6,0.1,1.9,0.9,2.7,2c0.9,1.1,1.8,2,3.4,2 c2.487,0,3.82-0.125,4.622-0.555C21.356,34.056,22.649,33,24,33v-0.025c-5.668-0.182-9.289-2.066-10.975-4.975 c-3.665,0.042-6.856,0.405-8.677,0.707c-0.058-0.327-0.108-0.656-0.151-0.987c1.797-0.296,4.843-0.647,8.345-0.714 c-0.112-0.276-0.209-0.559-0.291-0.849c-3.511-0.178-6.541-0.039-8.187,0.097c-0.02-0.332-0.047-0.663-0.051-0.999 c1.649-0.135,4.597-0.27,8.018-0.111c-0.079-0.5-0.13-1.011-0.13-1.543c0-1.7,0.6-3.5,1.7-5c-0.5-1.7-1.2-5.3,0.2-6.6 c2.7,0,4.6,1.3,5.5,2.1C21,13.4,22.9,13,25,13s4,0.4,5.6,1.1c0.9-0.8,2.8-2.1,5.5-2.1c1.5,1.4,0.7,5,0.2,6.6c1.1,1.5,1.7,3.2,1.6,5 c0,0.484-0.045,0.951-0.11,1.409c3.499-0.172,6.527-0.034,8.204,0.102c-0.002,0.337-0.033,0.666-0.051,0.999 c-1.671-0.138-4.775-0.28-8.359-0.089c-0.089,0.336-0.197,0.663-0.325,0.98c3.546,0.046,6.665,0.389,8.548,0.689 c-0.043,0.332-0.093,0.661-0.151,0.987c-1.912-0.306-5.171-0.664-8.879-0.682C35.112,30.873,31.557,32.75,26,32.969V33 c2.6,0,5,3.9,5,6.6V45c0,0.823,0.498,1.53,1.209,1.836C41.37,43.804,48,35.164,48,25C48,12.318,37.683,2,25,2S2,12.318,2,25 C2,35.164,8.63,43.804,17.791,46.836z"></path>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/gedeonkedi" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 48 48">
+              <path fill="#0288D1" d="M42,37c0,2.762-2.238,5-5,5H11c-2.761,0-5-2.238-5-5V11c0-2.762,2.239-5,5-5h26c2.762,0,5,2.238,5,5V37z"></path>
+              <path fill="#FFF" d="M12 19H17V36H12zM14.485 17h-.028C12.965 17 12 15.888 12 14.499 12 13.08 12.995 12 14.514 12c1.521 0 2.458 1.08 2.486 2.499C17 15.887 16.035 17 14.485 17zM36 36h-5v-9.099c0-2.198-1.225-3.698-3.192-3.698-1.501 0-2.313 1.012-2.707 1.99C24.957 25.543 25 26.511 25 27v9h-5V19h5v2.616C25.721 20.5 26.85 19 29.738 19c3.578 0 6.261 2.25 6.261 7.274L36 36 36 36z"></path>
+            </svg>
+          </a>
+          <a href="https://web.facebook.com/kediged/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 48 48">
+              <path fill="#3F51B5" d="M42,37c0,2.762-2.238,5-5,5H11c-2.761,0-5-2.238-5-5V11c0-2.762,2.239-5,5-5h26c2.762,0,5,2.238,5,5V37z"></path>
+              <path fill="#FFF" d="M34.368,25H31v13h-5V25h-3v-4h3v-2.41c0.002-3.508,1.459-5.59,5.592-5.59H35v4h-2.287C31.104,17,31,17.6,31,18.723V21h4L34.368,25z"></path>
+            </svg>
+          </a>
+        </div>
+        <p>&copy; 2026 Gédéon KEDI - Tous droits réservés.</p>
+      </div>
     </footer>
   </body>
 </html>
