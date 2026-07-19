@@ -1,8 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Merriweather:wght@400;700&display=swap');
 
-/* ========================
-   CSS Custom Properties
-   ======================== */
+/* CSS Custom Properties */
 :root {
     --color-primary: #b50000;
     --color-primary-dark: #8a0000;
@@ -22,30 +20,28 @@
     --transition-speed: 0.3s;
 }
 
-/* ========================
-   Dark Mode Variables
-   ======================== */
+/* Dark Mode Variables */
 #dark-mode-toggle {
     display: none;
 }
 
-#dark-mode-toggle:checked ~ .dark-mode-btn .icon-sun {
+#dark-mode-toggle:checked~.dark-mode-btn .icon-sun {
     display: none;
 }
 
-#dark-mode-toggle:checked ~ .dark-mode-btn .icon-moon {
+#dark-mode-toggle:checked~.dark-mode-btn .icon-moon {
     display: inline;
 }
 
-#dark-mode-toggle:not(:checked) ~ .dark-mode-btn .icon-sun {
+#dark-mode-toggle:not(:checked)~.dark-mode-btn .icon-sun {
     display: inline;
 }
 
-#dark-mode-toggle:not(:checked) ~ .dark-mode-btn .icon-moon {
+#dark-mode-toggle:not(:checked)~.dark-mode-btn .icon-moon {
     display: none;
 }
 
-#dark-mode-toggle:checked ~ * {
+#dark-mode-toggle:checked~* {
     color-scheme: dark;
 }
 
@@ -64,9 +60,7 @@ body:has(#dark-mode-toggle:checked) {
     --color-skill-bar-bg: #444444;
 }
 
-/* ========================
-   Reset & Base
-   ======================== */
+/* Reset & Base */
 * {
     margin: 0;
     padding: 0;
@@ -114,14 +108,13 @@ label:focus-visible {
     top: 0;
 }
 
-/* ========================
-   Animations au scroll
-   ======================== */
+/* Animations au scroll */
 @keyframes fade-in-up {
     from {
         opacity: 0;
         transform: translateY(40px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -133,6 +126,7 @@ label:focus-visible {
         opacity: 0;
         transform: translateX(-40px);
     }
+
     to {
         opacity: 1;
         transform: translateX(0);
@@ -144,6 +138,7 @@ label:focus-visible {
         opacity: 0;
         transform: translateX(40px);
     }
+
     to {
         opacity: 1;
         transform: translateX(0);
@@ -155,6 +150,7 @@ label:focus-visible {
         opacity: 0;
         transform: scale(0.9);
     }
+
     to {
         opacity: 1;
         transform: scale(1);
@@ -187,6 +183,7 @@ label:focus-visible {
 
 /* Fallback pour les navigateurs sans animation-timeline */
 @supports not (animation-timeline: view()) {
+
     .animate-on-scroll,
     .animate-on-scroll-left,
     .animate-on-scroll-right,
@@ -195,9 +192,7 @@ label:focus-visible {
     }
 }
 
-/* ========================
-   Navigation
-   ======================== */
+/* Navigation */
 nav {
     color: white;
     padding: 2rem 10%;
@@ -294,9 +289,7 @@ nav ul li a:hover {
     display: none;
 }
 
-/* ========================
-   Hero Section
-   ======================== */
+/* Hero Section  */
 .hero-section {
     display: flex;
     position: relative;
@@ -381,9 +374,7 @@ nav ul li a:hover {
     transform: translateY(-2px);
 }
 
-/* ========================
-   About Section
-   ======================== */
+/* About Section */
 .about-section {
     display: flex;
     justify-content: center;
@@ -459,9 +450,7 @@ nav ul li a:hover {
     transform: translateY(-2px);
 }
 
-/* ========================
-   Skills Section
-   ======================== */
+/* Skills Section */
 .my-skills-section {
     display: flex;
     flex-direction: column;
@@ -532,9 +521,7 @@ nav ul li a:hover {
     transition: width 1.2s ease-out;
 }
 
-/* ========================
-   Projects Section
-   ======================== */
+/* --- Projects Section --- */
 .projects-section {
     display: flex;
     flex-direction: column;
@@ -580,7 +567,7 @@ nav ul li a:hover {
     color: #fff;
 }
 
-.filter-input:checked + .filter-btn {
+.filter-input:checked+.filter-btn {
     background-color: var(--color-primary);
     color: #fff;
 }
@@ -702,9 +689,7 @@ nav ul li a:hover {
     transition: background-color var(--transition-speed), color var(--transition-speed);
 }
 
-/* ========================
-   Experience / Timeline
-   ======================== */
+/* --- Experience / Timeline --- */
 .experience-section {
     display: flex;
     flex-direction: column;
@@ -805,9 +790,7 @@ nav ul li a:hover {
     line-height: 1.6;
 }
 
-/* ========================
-   Contact Section
-   ======================== */
+/*  --- Contact Section --- */
 .contact-section {
     display: flex;
     flex-direction: column;
@@ -891,9 +874,7 @@ nav ul li a:hover {
     font-weight: 600;
 }
 
-/* ========================
-   Footer
-   ======================== */
+/* --- Footer --- */
 .site-footer {
     background: var(--color-footer-bg);
     padding: 30px 20px;
@@ -938,9 +919,7 @@ nav ul li a:hover {
     font-size: 0.85rem;
 }
 
-/* ========================
-   Responsive: Mobile (≤ 480px)
-   ======================== */
+/* --- Responsive: Mobile (≤ 480px) --- */
 @media (max-width: 480px) {
     nav {
         padding: 1rem 5%;
@@ -1035,9 +1014,7 @@ nav ul li a:hover {
     }
 }
 
-/* ========================
-   Responsive: Tablet (≤ 768px)
-   ======================== */
+/* --- Responsive: Tablet (≤ 768px) ---*/
 @media (max-width: 768px) {
     nav ul {
         position: absolute;
@@ -1054,7 +1031,7 @@ nav ul li a:hover {
         transition: max-height 0.3s ease-out;
     }
 
-    #menu-checkbox:checked ~ ul {
+    #menu-checkbox:checked~ul {
         max-height: 100vh;
     }
 
@@ -1063,9 +1040,10 @@ nav ul li a:hover {
     }
 
     .dark-mode-btn {
-        position: absolute;
+        position: fixed;
         right: 5%;
-        top: 1rem;
+        bottom: 1rem;
+        background: rgba(12, 12, 12, 0.692);
     }
 
     .hero-text h1 {
@@ -1095,6 +1073,10 @@ nav ul li a:hover {
         transform: translateX(-50%);
     }
 
+    .about-text p {
+        font-size: .825rem;
+    }
+
     .projects-grid {
         grid-template-columns: 1fr;
     }
@@ -1117,9 +1099,7 @@ nav ul li a:hover {
     }
 }
 
-/* ========================
-   Responsive: Desktop (≥ 1024px)
-   ======================== */
+/* --- Responsive Desktop 1024 --- */
 @media (min-width: 1024px) {
     .projects-grid {
         grid-template-columns: repeat(3, 1fr);
