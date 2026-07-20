@@ -934,6 +934,10 @@ nav ul li a:hover {
         padding: 0.4rem;
     }
 
+    .hero-section{
+        background-size: cover;
+    }
+
     .hero-text h1 {
         font-size: 1.8rem;
     }
